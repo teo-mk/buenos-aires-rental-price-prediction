@@ -1,0 +1,18 @@
+# Core
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+
+# Plotting
+matplotlib
+seaborn
+
+# Geospatial (regional extension)
+geopandas
+shapely
+haversine
+
+# Notebooks
+jupyter

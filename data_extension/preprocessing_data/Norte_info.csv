@@ -1,0 +1,6 @@
+Column,Min,Max,Mean,Median
+STotalM2,20.0,300.0,70,58.0
+SConstrM2,20.0,300.0,62,52.0
+Banos,0.0,10.0,1,1.0
+Cocheras,0.0,5.0,0,1.0
+Antiguedad,0.0,100.0,8,2.0
